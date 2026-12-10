@@ -13,8 +13,8 @@ h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.23;letter-spacing:-.06em}h1{font-size
 <section id="home" class="panel"><div class="hero"><div><p class="kicker">우리 반 얼굴 퀴즈</p><h1>얼굴을 보고,<br>이름을 떠올려요.</h1><p class="copy">사진 명렬표를 열면 학생 한 명씩 이름을 연습할 수 있어요. 답을 확인하고 헷갈린 이름만 다시 만나 보세요.</p></div><div class="art" aria-hidden="true"><div class="print one"><img id="artA" alt=""><span>보리</span></div><div class="print two"><img id="artB" alt=""><span>도담</span></div></div></div>
 <div class="drop" id="drop"><div><h3>사진 명렬표 불러오기</h3><small>HWP · HWPX 또는 PNG · JPG 사진 카드</small></div><button class="btn main" id="choose">파일 선택</button><input class="filepick" id="files" type="file" accept=".hwp,.hwpx,.png,.jpg,.jpeg,.webp,.bmp" multiple></div><div class="homefoot"><span class="sub">여러 반의 파일을 한꺼번에 선택하거나 끌어다 놓으세요.</span><button id="demo" class="link">동물 명렬표로 체험하기 →</button></div>
 <p id="loadStatus" class="loading" role="status"></p><p id="homeError" class="err" role="alert"></p>
-<details class="fold"><summary>어떤 명렬표를 사용할 수 있나요?</summary><p>사진과 ‘31번 홍길동’ 같은 글자가 같은 칸에 있거나, 사진 바로 아래 같은 열에 이름표가 있는 표를 권장합니다. 한 학생의 사진과 이름이 한 장의 그림이면 아래쪽 글자를 기기 안에서 읽습니다. 테두리가 있는 명렬표 캡처는 사진 아래 이름표까지 포함한 채 넣으면 칸을 자동으로 나눕니다. 자동 분리가 어려운 스캔은 확인 화면에서 가로 칸과 세로 줄을 지정해 나눌 수 있습니다. 제목이나 바깥 여백이 크면 표 부분만 잘라 넣어 주세요. 암호가 설정된 문서는 한글에서 암호 없는 사본으로 저장해 주세요.</p></details></section>
-<section hidden id="review" class="panel"><div class="topline"><div><p class="kicker">명렬표 확인</p><h2>사진과 이름이 맞나요?</h2></div><button class="link reset">명단 비우기</button></div><p class="reviewIntro">퀴즈에 나올 사진을 확인하고 이름과 번호를 고쳐 주세요. 사진 안에 이름표가 보이면 ‘사진 아래 자르기’로 가릴 수 있어요.</p><p id="importNotes" class="notice" hidden></p><div class="reviewtools"><label><input id="priority" type="checkbox" checked> 불확실한 이름 먼저</label><label id="groupBox" hidden>연습할 명렬표 <select id="group"></select></label><nav id="pageNav" class="row" aria-label="명렬표 페이지" hidden><span id="rangeInfo"></span><button id="prevPage" class="btn">이전 쪽</button><select id="pagePick" aria-label="확인할 쪽"></select><button id="nextPage" class="btn">다음 쪽</button></nav></div><div id="cards" class="cards"></div><div class="stick"><span id="count" role="status"></span><button class="link" id="findBlank" hidden>빈 이름으로 이동</button><button class="btn soft" id="daily">하루 10명</button><button class="btn main" id="start">이름 퀴즈 시작 →</button></div><p role="alert" id="reviewError" class="err"></p></section>
+<details class="fold"><summary>어떤 명렬표를 사용할 수 있나요?</summary><p>사진과 ‘31번 홍길동’ 같은 글자가 같은 칸에 있거나, 사진 바로 아래 같은 열에 이름표가 있는 표를 권장합니다. 사진이 별도 표 위에 떠 있는 문서도 이름표 위 칸과 사진 위치가 일치하면 연결합니다. 한 학생의 사진과 이름이 한 장의 그림이면 아래쪽 글자를 기기 안에서 읽습니다. 테두리가 있는 명렬표 캡처는 사진 아래 이름표까지 포함한 채 넣으면 칸을 자동으로 나눕니다. 자동 분리가 어려운 스캔은 확인 화면에서 가로 칸과 세로 줄을 지정해 나눌 수 있습니다. 제목이나 바깥 여백이 크면 표 부분만 잘라 넣어 주세요. 암호가 설정된 문서는 한글에서 암호 없는 사본으로 저장해 주세요.</p></details></section>
+<section hidden id="review" class="panel"><div class="topline"><div><p class="kicker">명렬표 확인</p><h2>사진과 이름이 맞나요?</h2></div><button class="link reset">명단 비우기</button></div><p class="reviewIntro">퀴즈에 나올 사진을 확인하고 이름과 번호를 고쳐 주세요. 사진 안에 이름표가 보이면 ‘사진 비율 · 아래 자르기’로 가릴 수 있어요.</p><p id="importNotes" class="notice" hidden></p><div class="reviewtools"><label><input id="priority" type="checkbox" checked> 불확실한 이름 먼저</label><label id="groupBox" hidden>연습할 명렬표 <select id="group"></select></label><nav id="pageNav" class="row" aria-label="명렬표 페이지" hidden><span id="rangeInfo"></span><button id="prevPage" class="btn">이전 쪽</button><select id="pagePick" aria-label="확인할 쪽"></select><button id="nextPage" class="btn">다음 쪽</button></nav></div><details class="adjust" id="referenceBox"><summary>번호로 이름 대조하기</summary><p>원본 명단에서 번호와 이름을 한 줄에 한 명씩 붙여넣으세요. 한 파일 안에서 한 번만 나오는 번호를 대조합니다. 고칠 이름은 결과에서 직접 선택하세요.</p><label for="referenceNames">번호와 이름</label><br><textarea id="referenceNames" rows="4" cols="30" placeholder="1번 도담&#10;2번 보리" autocomplete="off" spellcheck="false"></textarea><br><button class="btn" id="compareNames">대조하기</button><p role="status" id="referenceResult"></p><ul id="referenceList"></ul></details><div id="cards" class="cards"></div><div class="stick"><span id="count" role="status"></span><button class="link" id="findBlank" hidden>빈 이름으로 이동</button><button class="btn soft" id="daily">하루 10명</button><button class="btn main" id="start">이름 퀴즈 시작 →</button></div><p role="alert" id="reviewError" class="err"></p></section>
 <section hidden id="play" class="panel"><div class="topline"><div><p class="kicker" id="modeTitle">이름 퀴즈</p><strong id="counter"></strong></div><button class="link reset">명단 비우기</button></div><div class="progress"><i id="barFill"></i></div><div class="gamegrid"><div class="portrait"><span class="sub" id="photoStatus" role="status"></span><img id="portrait" alt="이번 문제의 사진"></div><div class="question"><span class="tag" id="number"></span><h2 style="margin-top:10px">이름이 무엇인가요?</h2><form id="guess" autocomplete="off"><label for="answer">이름 입력</label><input id="answer" type="text" autocomplete="off" spellcheck="false" maxlength="60" autocapitalize="off" placeholder="이름을 입력하세요" required><div class="actions"><button class="btn main" type="submit">정답 확인</button><button class="link" type="button" id="skip">모르겠어요</button></div></form><div id="after" hidden><div id="feedback" class="feedback" role="status"></div><div class="actions"><button id="next" class="btn main"></button></div></div></div></div></section>
 <section hidden id="result" class="panel"><div class="topline"><div><p class="kicker">연습 결과</p><h2>이번 연습을 마쳤어요.</h2></div><button class="link reset">명단 비우기</button></div><div id="score" class="big"></div><p id="resultNote"></p><div class="misses" id="misses"></div><div class="actions"><button class="btn soft" id="retry">헷갈린 이름만 다시</button><button class="btn main" id="again">전체 다시 연습</button><button class="link" id="back">명렬표 확인</button></div></section>
 </main><footer><details><summary>개인정보 처리 방식</summary>사진·이름·점수는 열린 탭의 메모리에서만 처리합니다. 이 페이지는 서버 통신과 자동 저장을 사용하지 않습니다. ‘명단 비우기’ 또는 새로고침으로 현재 연습을 지울 수 있습니다.</details><button class="link mini" id="showLic">오픈소스 고지</button></footer><dialog id="licenses"><button id="closeLic" class="btn">닫기</button><pre id="licText"></pre></dialog>
@@ -17176,10 +17176,13 @@ else if (typeof exports === 'object')
 </script>
 <script type="text/plain" id="hwpWorker">function label(text) {
   const s=text.normalize('NFKC').replace(/[\u200b-\u200d]/g,'').trim().replace(/\s+/g,' ');
-  const m=s.match(/^(?:(\d{1,2})\s*학년\s*)?(?:(\d{1,2})\s*반\s*)?(?:제\s*)?(\d{1,5})\s*(?:번|호|[.)])?\s*[-:·]?\s*([가-힣A-Za-z][가-힣A-Za-z .·'-]{0,38})$/u);
-  if(!m) return null;
-  const name=/^[가-힣 ]+$/.test(m[4])?m[4].replace(/\s/g,''):m[4].trim();
-  if(!name || /학년|이름|번호|사진|명렬표|성명/.test(name)) return null;
+  const m=s.match(/^(?:(\d{1,2})\s*학년\s*)?(?:(\d{1,2})\s*반\s*)?(?:제\s*)?(\d{1,5})(?!\d)(.*)$/u);
+  if(!m)return null;
+  const tail=m[4].replace(/^(?:번|호)|^\s+(?:번|호)(?=\s|$)/u,'');
+  const raw=tail.trim().replace(/^[.)\-:·]\s*/u,'').trim();
+  if(!/^[가-힣A-Za-z][가-힣A-Za-z .·'-]{0,38}$/u.test(raw))return null;
+  const name=/^[가-힣 ]+$/.test(raw)?raw.replace(/\s/g,''):raw;
+  if(/학년|이름|번호|사진|명렬표|성명/.test(name))return null;
   return {number:[m[1]&&m[1]+'학년',m[2]&&m[2]+'반',m[3]+'번'].filter(Boolean).join(' '),name};
 }
 // Match only a complete, unique number/name line immediately below the image, on the same page.
@@ -17237,6 +17240,7 @@ self.onmessage=async({data})=>{
     }
     const ptr=tess._malloc(data.pixels.byteLength);
     try{
+      api.SetPageSegMode(data.psm===13?13:7);
       api.SetVariable('tessedit_char_whitelist',data.digits?'0123456789':'');
       tess.HEAPU8.set(data.pixels,ptr);api.SetImage(ptr,data.w,data.h,4,data.w*4);api.SetSourceResolution(300);
       const value={text:api.GetUTF8Text(),confidence:api.MeanTextConf()};api.Clear();
@@ -17327,16 +17331,129 @@ class Package {
 const cleanName = s => s.normalize('NFC').trim().replace(/\s+/gu,'').toLocaleLowerCase('ko');
 function label(text) {
   const s=text.normalize('NFKC').replace(/[\u200b-\u200d]/g,'').trim().replace(/\s+/g,' ');
-  const m=s.match(/^(?:(\d{1,2})\s*학년\s*)?(?:(\d{1,2})\s*반\s*)?(?:제\s*)?(\d{1,5})\s*(?:번|호|[.)])?\s*[-:·]?\s*([가-힣A-Za-z][가-힣A-Za-z .·'-]{0,38})$/u);
-  if(!m) return null;
-  const name=/^[가-힣 ]+$/.test(m[4])?m[4].replace(/\s/g,''):m[4].trim();
-  if(!name || /학년|이름|번호|사진|명렬표|성명/.test(name)) return null;
+  const m=s.match(/^(?:(\d{1,2})\s*학년\s*)?(?:(\d{1,2})\s*반\s*)?(?:제\s*)?(\d{1,5})(?!\d)(.*)$/u);
+  if(!m)return null;
+  const tail=m[4].replace(/^(?:번|호)|^\s+(?:번|호)(?=\s|$)/u,'');
+  const raw=tail.trim().replace(/^[.)\-:·]\s*/u,'').trim();
+  if(!/^[가-힣A-Za-z][가-힣A-Za-z .·'-]{0,38}$/u.test(raw))return null;
+  const name=/^[가-힣 ]+$/.test(raw)?raw.replace(/\s/g,''):raw;
+  if(/학년|이름|번호|사진|명렬표|성명/.test(name))return null;
   return {number:[m[1]&&m[1]+'학년',m[2]&&m[2]+'반',m[3]+'번'].filter(Boolean).join(' '),name};
 }
 function txt(root, owner, tag) {
   return nodes(root,'t').filter(x=>!owner || ancestor(x,tag)===owner).map(x=>x.textContent).join(' ').trim();
 }
-function identify(xml) {
+function labelBelow(grid,photo){
+  const y=photo.y+photo.h,first=grid.get(photo.x+','+y);
+  if(!first||first.allPics||first.w>photo.w)return null;
+  // Read only cells contained within the horizontal span of this portrait.
+  const parts=[];
+  for(let x=photo.x;x<photo.x+photo.w;){
+    const part=grid.get(x+','+y);if(!part||part.allPics||part.w<1||x+part.w>photo.x+photo.w)return null;
+    parts.push(part.text);x+=part.w;
+  }
+  const combined=label(parts.join(' '));if(combined)return combined;
+  if(parts.length===1&&/^\d{1,5}\s*(?:번|호)?$/.test(first.text)){
+    const next=grid.get(photo.x+','+(y+first.h));
+    if(next&&!next.allPics&&next.w===photo.w)return label(first.text+' '+next.text);
+  }
+  return null;
+}
+function frameRatio(pic){
+  const child=tag=>Array.from(pic.children).find(e=>e.localName===tag);
+  const rotation=Number(child('rotationInfo')?.getAttribute('angle')||0);
+  if(rotation%180!==0)return null;
+  const size=child('sz');
+  for(const node of [size,child('curSz')]){
+    if(!node||node===size&&['widthRelTo','heightRelTo'].some(k=>node.hasAttribute(k)&&node.getAttribute(k)!=='ABSOLUTE'))continue;
+    const w=Number(node.getAttribute('width')),h=Number(node.getAttribute('height'));
+    if(w>0&&h>0&&Number.isFinite(w/h))return w/h;
+  }
+  return null;
+}
+// Match page-positioned pictures with empty portrait cells that have a caption directly underneath.
+function floatingLabels(xml) {
+  const sections=nodes(xml,'sec'), matches=new WeakMap();let unpaired=0;
+  const child=(e,tag)=>Array.from(e?.children||[]).find(n=>n.localName===tag);
+  const direct=(e,tag)=>Array.from(e.children).filter(n=>n.localName===tag);
+  function bounds(obj,para){
+    const pos=child(obj,'pos'),size=child(obj,'sz');
+    if(!pos||!size||pos.getAttribute('treatAsChar')!=='0'||
+      pos.getAttribute('horzRelTo')!=='PAGE'||pos.getAttribute('horzAlign')!=='LEFT'||
+      pos.getAttribute('vertAlign')!=='TOP')return null;
+    if(['widthRelTo','heightRelTo'].some(k=>size.hasAttribute(k)&&size.getAttribute(k)!=='ABSOLUTE'))return null;
+    const basis=pos.getAttribute('vertRelTo');
+    const line=child(child(para,'linesegarray'),'lineseg');
+    if(basis!=='PAGE'&&(basis!=='PARA'||!line?.hasAttribute('vertpos')||child(para,'linesegarray').children.length!==1))return null;
+    if(!pos.hasAttribute('horzOffset')||!pos.hasAttribute('vertOffset'))return null;
+    const x=Number(pos.getAttribute('horzOffset')),y=Number(pos.getAttribute('vertOffset'))+(basis==='PARA'?Number(line.getAttribute('vertpos')):0);
+    const w=Number(size.getAttribute('width')),h=Number(size.getAttribute('height'));
+    return w>0&&h>0&&[x,y,w,h].every(Number.isFinite)?{x,y,w,h}:null;
+  }
+  function captionSlots(table,box){
+    const rows=direct(table,'tr'),slots=[];
+    if(rows.length<2||nodes(table,'tbl').length)return slots;
+    let y=box.y,previous=null;
+    for(const [rowIndex,tr] of rows.entries()){
+      let x=box.x;
+      const row=direct(tr,'tc').map((cell,col)=>{
+        const addr=child(cell,'cellAddr'),span=child(cell,'cellSpan'),sz=child(cell,'cellSz');
+        if(!addr||Number(addr.getAttribute('rowAddr'))!==rowIndex||Number(addr.getAttribute('colAddr'))!==col||
+          (span&&['colSpan','rowSpan'].some(k=>Number(span.getAttribute(k))!==1)))return null;
+        const w=Number(sz?.getAttribute('width')),h=Number(sz?.getAttribute('height'));
+        const value={x,y,w,h,text:txt(cell,cell,'tc'),hasPicture:nodes(cell,'pic').length>0};
+        x+=w;return value;
+      });
+      if(!row.length||row.some(c=>!c||!(c.w>0&&c.h>0)||c.h!==row[0].h))return [];
+      if(previous)for(const [i,c] of row.entries()){
+        const above=previous[i],info=label(c.text);
+        if(info&&above&&!above.text&&!above.hasPicture&&above.x===c.x&&above.w===c.w)slots.push({...above,info});
+      }
+      previous=row;y+=row[0].h;
+    }
+    return slots;
+  }
+  for(const section of sections){
+    let photos=[],slots=[],lastY=null;
+    function matchPage(){
+      const claims=new Map();
+      for(const p of photos){
+        const candidates=slots.filter(s=>{
+          const overlap=(a,w,b,v)=>Math.max(0,Math.min(a+w,b+v)-Math.max(a,b));
+          return overlap(p.x,p.w,s.x,s.w)*overlap(p.y,p.h,s.y,s.h)>=.84*p.w*p.h&&
+            p.w>=s.w*.55&&p.h>=s.h*.55;
+        });
+        for(const s of candidates){
+          const prev=claims.get(s);
+          claims.set(s,prev!==undefined||candidates.length!==1?null:p.pic);
+        }
+      }
+      for(const [slot,pic] of claims)if(pic)matches.set(pic,slot.info);
+      if([...claims.values()].some(Boolean))unpaired+=slots.filter(slot=>!claims.get(slot)).length;
+      photos=[];slots=[];
+    }
+    for(const para of direct(section,'p')){
+      const line=child(child(para,'linesegarray'),'lineseg');
+      const y=line?.hasAttribute('vertpos')?Number(line.getAttribute('vertpos')):null;
+      if(para.getAttribute('pageBreak')==='1'||para.getAttribute('columnBreak')==='1'||
+          y!==null&&lastY!==null&&y<lastY)matchPage();
+      lastY=y;
+      for(const run of direct(para,'run'))for(const obj of run.children){
+        if(obj.localName!=='tbl'&&obj.localName!=='pic')continue;
+        const box=bounds(obj,para);if(!box)continue;
+        if(obj.localName==='pic')photos.push({...box,pic:obj});
+        else slots.push(...captionSlots(obj,box));
+      }
+    }
+    matchPage();
+  }
+  return {matches,unpaired};
+}
+
+
+function identify(xml,notes=[]) {
+  const {matches:floating,unpaired}=floatingLabels(xml);
+  if(unpaired)notes.push('표에서 사진과 연결되지 않은 이름표가 '+unpaired+'개 있습니다. 원본에서 해당 칸의 사진을 확인하세요.');
   const tables=new Map(), cells=new WeakMap(), output=[];
   for(const table of nodes(xml,'tbl')) {
     const grid=new Map(); tables.set(table,grid);
@@ -17361,8 +17478,8 @@ function identify(xml) {
       if(here && here.pics.length===1 && here.allPics===1){
         info=label(here.text);
         if(!info){
-          const below=grid.get(here.x+','+(here.y+here.h)), right=grid.get((here.x+here.w)+','+here.y);
-          const candidates=[below,right].filter(c=>c && !c.allPics).map(c=>label(c.text)).filter(Boolean);
+          const right=grid.get((here.x+here.w)+','+here.y);
+          const candidates=[labelBelow(grid,here),right&&!right.allPics?label(right.text):null].filter(Boolean);
           if(candidates.length===1) info=candidates[0];
         }
       }
@@ -17374,8 +17491,7 @@ function identify(xml) {
         if(cell?.allPics!==1)break;
         info=label(cell.text);
         const table=tables.get(ancestor(outer,'tbl'));
-        const below=table?.get(cell.x+','+(cell.y+cell.h));
-        if(!info&&below&&!below.allPics)info=label(below.text);
+        if(!info&&table)info=labelBelow(table,cell);
       }
     }else if(!info && !td){
       const p=ancestor(pic,'p');
@@ -17385,6 +17501,7 @@ function identify(xml) {
         if(!info && next?.localName==='p' && !nodes(next,'pic').length) info=label(txt(next,next,'p'));
       }
     }
+    info=info||floating.get(pic)||null;
     let clip=null;
     const c=nodes(pic,'imgClip')[0], dim=nodes(pic,'imgDim')[0];
     if(c&&dim){
@@ -17392,7 +17509,7 @@ function identify(xml) {
       const box=[+c.getAttribute('left')/w,+c.getAttribute('top')/h,+c.getAttribute('right')/w,+c.getAttribute('bottom')/h];
       if(box.every(n=>n>=0 && n<=1) && box[2]>box[0] && box[3]>box[1]) clip=box;
     }
-    output.push({ref,info,clip});
+    output.push({ref,info,clip,aspect:frameRatio(pic)});
   }
   return output;
 }
@@ -17475,22 +17592,36 @@ async function splitPrintedLabel(c,band,engine){
     if(blank!==undefined){end=blank;break;}
   }
   if(end<=xs[0])return null;
-  async function read(l,r,digits){
+  async function read(l,r,digits,channel='rgb',psm=7){
     const w=r-l+1,sub=canvas(w*3,height),source=sub.getContext('2d'),pix=source.createImageData(sub.width,height);
     for(let y=0;y<height;y++)for(let x=0;x<sub.width;x++){
-      const i=4*(y*sub.width+x),v=data[4*(y*width+l+Math.floor(x/3))+x%3];
+      const i=4*(y*sub.width+x),j=4*(y*width+l+Math.floor(x/3));
+      const v=channel==='rgb'?data[j+x%3]:channel==='min'?Math.min(data[j],data[j+1],data[j+2]):(data[j]+2*data[j+1]+data[j+2])/4;
       pix.data[i]=pix.data[i+1]=pix.data[i+2]=v;pix.data[i+3]=255;
     }
     source.putImageData(pix,0,0);
-    const scale=Math.min(6,Math.max(1,75/height)),out=canvas(w*scale+24,height*scale+24),ctx=out.getContext('2d');
+    const scale=psm===13?5:Math.min(6,Math.max(1,75/height)),out=canvas(w*scale+24,height*scale+24),ctx=out.getContext('2d');
     ctx.fillStyle='white';ctx.fillRect(0,0,out.width,out.height);ctx.drawImage(sub,12,12,out.width-24,out.height-24);
     const pixels=ctx.getImageData(0,0,out.width,out.height).data;
-    return engine.request({pixels,w:out.width,h:out.height,digits},[pixels.buffer]);
+    return engine.request({pixels,w:out.width,h:out.height,digits,psm},[pixels.buffer]);
   }
   const n=await read(xs[0],end,true),name=await read(xs[split],xs.at(-1),false);
   const num=n.text.trim(),person=name.text.trim().replace(/\s/g,'');
   if(!/^\d{1,5}$/.test(num)||!/^([가-힣]{2,8})$/.test(person))return null;
-  return {info:{number:num+'번',name:person},confidence:Math.min(n.confidence,name.confidence)};
+  const chars=Array.from(person),left=xs[split],pitch=(xs.at(-1)-left+1)/chars.length;
+  let confidence=Math.min(n.confidence,name.confidence);
+  if(glyph<=24&&pitch>=glyph*.75&&pitch<=glyph*1.45){
+    for(let i=0;i<chars.length;i++){
+      const a=left+Math.round(i*pitch),b=left+Math.round((i+1)*pitch)-1;
+      const vote=await read(a,b,false,'rgb',13),alt=vote.text.trim();
+      if(alt===chars[i]||!/^([가-힣])$/.test(alt)||vote.confidence<72)continue;
+      const other=await read(a,b,false,'gray',13),thin=await read(a,b,false,'min',13);
+      if([other,thin].every(v=>v.text.trim()===alt&&v.confidence>=72)
+          &&(vote.confidence+other.confidence+thin.confidence)/3>=84)chars[i]=alt;
+      confidence=Math.min(confidence,65);
+    }
+  }
+  return {info:{number:num+'번',name:chars.join('')},confidence};
 }
 
 
@@ -17510,9 +17641,11 @@ async function recognize(c,explicitBand) {
   const {text,confidence}=await engine.request({pixels,w:out.width,h:out.height},[pixels.buffer]);
   const simplified=text.trim().replace(/[|_]/g,'').replace(/^[^0-9가-힣]*|[^A-Za-z가-힣0-9]*$/g,'').replace(/(\d)\s+(?=\d)/g,'$1');
   const whole=label(simplified);
-  const separate=explicitBand?await splitPrintedLabel(c,band,engine):null;
-  const info=separate?.info||whole;
-  const score=separate?Math.min(separate.confidence,whole&&(whole.name!==info.name||whole.number!==info.number)?65:100):confidence;
+  const separate=explicitBand||band.likely?await splitPrintedLabel(c,band,engine):null;
+  const preferSeparate=separate&&(explicitBand||!whole||whole.number===separate.info.number);
+  const info=preferSeparate?separate.info:whole;
+  const conflict=separate&&whole&&(whole.name!==separate.info.name||whole.number!==separate.info.number);
+  const score=Math.min(preferSeparate?separate.confidence:confidence,conflict?65:100);
   return {info,cut:band.cut,likely:band.likely,confidence:score,band:[band.top/c.height,band.bottom/c.height]};
 }
 async function makeCard(c,info,fromImage=false,readOriginal=null,explicitBand=null,skipOCR=false){
@@ -17578,7 +17711,7 @@ function borderedCells(sheet){
   const aligned=cards.filter(a=>cards.some(b=>b!==a&&Math.abs(a.top-b.top)<Math.max(4,a.width*.055)&&Math.abs(a.width-b.width)<a.width*.18&&Math.abs(a.left-b.left)>a.width*.8));
   return aligned.filter(c=>c.hasLabel).length>=2?aligned.sort((a,b)=>Math.abs(a.top-b.top)<a.width*.05?a.left-b.left:a.top-b.top):[];
 }
-async function pictureCards(blob,clip,info,fromImage,readOriginal){
+async function pictureCards(blob,clip,info,fromImage,readOriginal,aspect=null){
   const photo=await raster(blob,clip);
   if(!info&&photo.width>=320&&photo.height>=70){
     const sheet=photo.fullRaster?await raster(blob,clip,3800):photo;
@@ -17589,13 +17722,15 @@ async function pictureCards(blob,clip,info,fromImage,readOriginal){
         const tile=canvas(c.width,c.height);
         tile.getContext('2d').drawImage(sheet,c.left,c.top,c.width,c.height,0,0,c.width,c.height);
         const card=await makeCard(tile,null,true,null,c.hasLabel?c.band:null,!c.hasLabel);
+        if(aspect)card.displayRatio=c.width/c.height*aspect/(sheet.width/sheet.height);
         if(!card.name)card.cut=c.band.cut;
         cards.push(card);
       }
       return cards;
     }
   }
-  return [await makeCard(photo,info,fromImage,readOriginal)];
+  const card=await makeCard(photo,info,fromImage,readOriginal);
+  card.displayRatio=aspect;return [card];
 }
 
 
@@ -17627,9 +17762,9 @@ async function importDoc(file,progress,original=file) {
     return layout;
   }
   for(const path of paths){
-    const xml=await doc.xml(path), pictures=identify(xml);
+    const xml=await doc.xml(path), pictures=identify(xml,notes);
     const hasText=nodes(xml,'t').some(t=>/[가-힣]/u.test(t.textContent));
-    for(const {ref,info,clip} of pictures){
+    for(const {ref,info,clip,aspect} of pictures){
       progress(++count,Boolean(info));
       const media=lookup.get(ref);
       if(!media){unsupported++;continue;}
@@ -17641,7 +17776,7 @@ async function importDoc(file,progress,original=file) {
           const byImage=await positioned();
           if(byImage.size)matched=byImage.get(await fingerprint(await blob.arrayBuffer()));
         }
-        cards.push(...await pictureCards(blob,clip,matched,false,readOriginal));
+        cards.push(...await pictureCards(blob,clip,matched,false,readOriginal,aspect));
       }catch{unsupported++;}
     }
   }
@@ -17689,7 +17824,10 @@ function gridOptions(card,getThumbnail){
         const x=Math.round(src.width*c/cols),y=Math.round(src.height*r/rows);
         const tile=canvas(Math.round(src.width*(c+1)/cols)-x,Math.round(src.height*(r+1)/rows)-y);
         tile.getContext('2d').drawImage(src,x,y,tile.width,tile.height,0,0,tile.width,tile.height);
-        const part=await makeCard(tile,null,true);part.group=card.group;parts.push(part);
+        const ratio=tile.width/tile.height;
+        const part=await makeCard(tile,null,true);part.group=card.group;
+        if(card.displayRatio)part.displayRatio=ratio*card.displayRatio/(src.width/src.height);
+        parts.push(part);
       }
       state.cards.splice(state.cards.indexOf(card),1,...parts);updateGroups();review();
     }catch{status.textContent='칸을 나누지 못했습니다. 칸 수를 확인해 주세요.';}
@@ -17713,9 +17851,13 @@ function reviewRows(){
   return rows.slice().sort((a,b)=>rank(a)-rank(b));
 }
 el('priority').onchange=()=>{state.page=0;review();};
-function paint(source,cut,target,maxSide=600){
-  const height=Math.max(1,Math.round(source.height*cut)), scale=Math.min(1,maxSide/Math.max(source.width,height));
-  target.width=Math.max(1,Math.round(source.width*scale));target.height=Math.max(1,Math.round(height*scale));
+function paint(source,card,target,maxSide=600){
+  const height=Math.max(1,Math.round(source.height*card.cut));
+  let width=source.width;
+  if(card.aspectMode==='portrait')width=height*.75;
+  else if(card.aspectMode!=='original'&&card.displayRatio)width=card.displayRatio*source.height;
+  const scale=Math.min(1,maxSide/Math.max(width,height));
+  target.width=Math.max(1,Math.round(width*scale));target.height=Math.max(1,Math.round(height*scale));
   target.getContext('2d').drawImage(source,0,0,source.width,height,0,0,target.width,target.height);
 }
 function stats(){
@@ -17741,14 +17883,19 @@ function reviewCard(c,i){
   const frame=node('div','previewbox'), preview=canvas(1,1), pending=node('span','mini','사진을 여는 중…');
   preview.setAttribute('aria-label','퀴즈에 표시될 사진 '+(i+1));frame.append(preview,pending);
   const fields=node('div','fields');fields.append(editField('번호',c.number,v=>c.number=v,36),editField('이름',c.name,v=>c.name=v,60));
-  const options=node('details','adjust');options.append(node('summary','','사진 아래 자르기'));
+  const options=node('details','adjust');options.append(node('summary','','사진 비율 · 아래 자르기'));
   const crop=node('input');crop.type='range';crop.min='15';crop.max='100';crop.value=String(Math.round(c.cut*100));crop.setAttribute('aria-label','사진에 남길 높이');
   const desc=node('span','mini','남길 높이 '+crop.value+'%');
   let thumbnail=null;
-  const redraw=()=>{if(thumbnail)paint(thumbnail,c.cut,preview,260);};
+  const redraw=()=>{if(thumbnail)paint(thumbnail,c,preview,260);};
   crop.oninput=()=>{c.cut=Number(crop.value)/100;redraw();desc.textContent='남길 높이 '+crop.value+'%';};
   const grid=gridOptions(c,()=>thumbnail);
-  options.append(crop,desc);box.append(head,frame);
+  const aspectLabel=node('label','','사진 비율 '),aspect=node('select');
+  if(c.displayRatio)aspect.add(new Option('한글 문서 비율','document'));
+  aspect.add(new Option('사진 원본 비율','original'));aspect.add(new Option('증명사진 3:4','portrait'));
+  aspect.value=c.aspectMode||(c.displayRatio?'document':'original');aspectLabel.append(aspect);
+  aspect.onchange=()=>{c.aspectMode=aspect.value;redraw();};
+  options.append(aspectLabel,crop,desc);box.append(head,frame);
   if(groupHint(c))box.append(node('span','mini',groupHint(c)));
   let strip=null;
   if(c.band){
@@ -17792,7 +17939,40 @@ function updateGroups(){
     ...state.groups.map(g=>new Option(g.title+' · '+counts.get(g)+'명',g.id)));
   el('group').value=state.group;el('groupBox').hidden=state.groups.length<2;
 }
-el('group').onchange=()=>{state.group=el('group').value;state.page=0;review();};
+function clearComparison(){
+  el('referenceNames').value='';el('referenceList').replaceChildren();el('referenceResult').textContent='';
+  el('referenceBox').open=false;
+}
+el('compareNames').onclick=()=>{
+  const result=el('referenceResult'),list=el('referenceList');list.replaceChildren();
+  if(state.groups.length>1&&state.group==='all'){result.textContent='먼저 연습할 명렬표에서 파일 하나를 선택하세요.';return;}
+  const numberKey=s=>{const m=s.normalize('NFKC').trim().match(/(?:^|\s)(\d{1,5})\s*(?:번|호)?$/u);return m?String(Number(m[1])):null;};
+  const unique=(map,key,value)=>{if(key!==null)map.set(key,map.has(key)?null:value);};
+  const references=new Map(),cards=new Map();let invalid=0,ambiguous=0,same=0,changes=0;
+  for(const line of el('referenceNames').value.split(/\r?\n/).map(s=>s.trim()).filter(Boolean)){
+    const entry=label(line);if(entry)unique(references,numberKey(entry.number),entry);else invalid++;
+  }
+  for(const card of scopedCards())unique(cards,numberKey(card.number),card);
+  for(const [key,entry] of references){
+    const card=cards.get(key);
+    if(!entry||!card){ambiguous++;continue;}
+    if(cleanName(card.name)===cleanName(entry.name)){same++;continue;}
+    const row=node('li'),apply=node('button','btn','이 이름 적용');
+    row.append(document.createTextNode(card.number+' · '+(card.name||'(빈 이름)')+' → '+entry.name+' '),apply);
+    const before=card.name;
+    apply.onclick=()=>{
+      const current=scopedCards().filter(c=>numberKey(c.number)===key);
+      if(current.length!==1||current[0]!==card||card.name!==before){el('compareNames').click();return;}
+      card.name=entry.name;card.checked=true;apply.disabled=true;apply.textContent='적용됨';review();
+    };
+    list.append(row);changes++;
+  }
+  result.textContent='일치 '+same+'개 · 확인할 이름 '+changes+'개 · 번호가 없거나 중복된 항목 '+ambiguous+'개'+(invalid?' · 읽지 못한 줄 '+invalid+'개':'');
+};
+el('referenceNames').oninput=()=>{el('referenceList').replaceChildren();el('referenceResult').textContent='';};
+
+
+el('group').onchange=()=>{clearComparison();state.group=el('group').value;state.page=0;review();};
 el('prevPage').onclick=()=>{state.page--;review();};
 el('nextPage').onclick=()=>{state.page++;review();};
 el('pagePick').onchange=()=>{state.page=Number(el('pagePick').value);review();};
@@ -17840,7 +18020,7 @@ async function question(){
   try{
     const source=await raster(c.photo,null,1200);
     if(id!==state.questionId)return;
-    const pic=canvas(1,1);paint(source,c.cut,pic);source.width=1;source.height=1;
+    const pic=canvas(1,1);paint(source,c,pic);source.width=1;source.height=1;
     photo.src=pic.toDataURL('image/png');await photo.decode();
     if(id!==state.questionId)return;
     photo.hidden=false;status.hidden=true;submit.disabled=answer.disabled=false;answer.focus({preventScroll:true});
@@ -17873,7 +18053,7 @@ function finishRound(){
   el('retry').hidden=!state.wrong.length;show('result');(state.wrong.length?el('retry'):el('again')).focus({preventScroll:true});
 }
 function ready(cards,notes){
-  state.cards=cards;state.page=0;state.group='all';updateGroups();el('importNotes').hidden=!notes.length;el('importNotes').textContent=notes.join(' ');review();
+  clearComparison();state.cards=cards;state.page=0;state.group='all';updateGroups();el('importNotes').hidden=!notes.length;el('importNotes').textContent=notes.join(' ');review();
 }
 function lock(on){state.busy=on;el('choose').disabled=on;el('demo').disabled=on;}
 async function loadFiles(files){
